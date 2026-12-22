@@ -1,0 +1,15 @@
+{
+  "geode": "6.1.0",
+  "gd": { "win": "2.2091" },
+  "id": "local.ai-decorator",
+  "name": "AI Decorator",
+  "version": "v0.1.0",
+  "developer": "local",
+  "description": "Decorate levels from a text prompt using your own AI API key.",
+  "settings": {
+    "max-objects": { "type": "int", "name": "Max objects per generation", "default": 500, "min": 10, "max": 3000 },
+    "marker-group": { "type": "int", "name": "Marker group ID", "description": "Every AI object gets this group. Use a group your levels do not use.", "default": 9999, "min": 1, "max": 9999 },
+    "editor-layer": { "type": "int", "name": "Editor layer for AI objects", "default": 0, "min": 0, "max": 500 },
+    "timeout": { "type": "int", "name": "Request timeout (seconds)", "default": 240, "min": 30, "max": 600 }
+  }
+}
