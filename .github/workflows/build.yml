@@ -1,0 +1,16 @@
+name: Build
+on: [push, workflow_dispatch]
+jobs:
+  win:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - shell: bash
+        run: mkdir -p src && mv *.cpp *.hpp src/
+      - uses: geode-sdk/build-geode-mod@main
+        with:
+          target: Win64
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ai-decorator-geode
+          path: "**/*.geode"
